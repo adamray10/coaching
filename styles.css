@@ -90,6 +90,8 @@ header {
   height: 193px;
   width: auto;
   mix-blend-mode: multiply;
+  position: relative;
+  top: -2px; /* optical centering: the lotus point makes it read low */
 }
 
 .nav-links {
@@ -992,7 +994,7 @@ footer {
 
 @media (max-width: 640px) {
   .navbar { flex-wrap: wrap; height: auto; padding: 6px 24px 10px; gap: 2px; }
-  .navbar .logo img { height: 161px; }
+  .navbar .logo img { height: 161px; top: 0; margin: -36px 0 -30px; }
   .nav-links { flex-wrap: wrap; gap: 12px; width: 100%; margin-top: 0; }
   .navbar .btn-dark { margin-top: 10px; margin-bottom: 4px; width: auto; align-self: flex-start; padding: 9px 22px; font-size: 0.875rem; text-align: center; }
 
