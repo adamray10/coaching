@@ -312,7 +312,8 @@ header {
 
 /* ── Testimonial (single quote) ───────────────── */
 .testimonial-section {
-  background: var(--beige-dark);
+  background: url('Gradient Background.jpg') center / cover no-repeat;
+  background-color: var(--beige-dark);
   padding: 100px 60px;
 }
 
@@ -707,7 +708,8 @@ header {
 
 /* ── Reserve Page ─────────────────────────────── */
 .reserve-section {
-  background: var(--beige);
+  background: linear-gradient(rgba(232,216,200,0.25), rgba(232,216,200,0.25)), url('Wave Texture.jpg') center / cover no-repeat;
+  background-color: var(--beige);
   padding: 120px 60px;
 }
 
@@ -749,7 +751,8 @@ header {
 
 /* ── FAQ Page ─────────────────────────────────── */
 .faq-section {
-  background: var(--beige);
+  background: url('Gradient Background.jpg') center / cover no-repeat;
+  background-color: var(--beige);
   padding: 100px 60px;
 }
 
